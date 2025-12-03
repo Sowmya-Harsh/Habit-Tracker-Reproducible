@@ -6,3 +6,7 @@ plot(mtcars$mpg, mtcars$hp,
      xlab = "Miles per Gallon",
      ylab = "Horsepower",
      main = "MPG vs Horsepower")
+# This is a new line
+boxplot(mtcars$mpg ~ mtcars$cyl)
+summary(lm(mpg ~ hp + wt, data = mtcars))
+summary(lm(mpg ~ hp + wt, data = mtcars))
