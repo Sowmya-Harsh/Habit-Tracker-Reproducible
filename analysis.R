@@ -8,3 +8,4 @@ plot(mtcars$mpg, mtcars$hp,
      main = "MPG vs Horsepower")
 # This is a new line
 boxplot(mtcars$mpg ~ mtcars$cyl)
+summary(lm(mpg ~ hp + wt, data = mtcars))
