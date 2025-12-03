@@ -9,3 +9,4 @@ plot(mtcars$mpg, mtcars$hp,
 # This is a new line
 boxplot(mtcars$mpg ~ mtcars$cyl)
 summary(lm(mpg ~ hp + wt, data = mtcars))
+summary(lm(mpg ~ hp + wt, data = mtcars))
